@@ -10,6 +10,10 @@ This academic presentation examines the ethical implications of predictive polic
 
 Its central concern is that historical data may reflect institutional decisions, reporting patterns, and unequal enforcement—not simply an objective record of criminal behavior. When those records train predictive systems, existing patterns can be automated and reinforced through feedback loops.
 
+## Watch the presentation
+
+[Watch the recorded presentation on YouTube](https://youtu.be/rUimZdtZDNs) (unlisted).
+
 ## Questions explored
 
 - Can historically generated crime data be considered an objective representation of criminal behavior?
@@ -19,8 +23,9 @@ Its central concern is that historical data may reflect institutional decisions,
 
 ## Materials
 
+- [Recorded presentation](https://youtu.be/rUimZdtZDNs)
 - [Slide-by-slide presentation outline](PRESENTATION-OUTLINE.md)
-- [Recorded presentation information](VIDEO.md)
+- [Recorded presentation details](VIDEO.md)
 - Original classroom slide deck and script are the source materials for this portfolio entry. The PDFs are not yet attached to this repository because the connected GitHub upload capability available in this session supports text files, not binary PDF uploads. They can be added through GitHub's web interface.
 
 ## Topics covered
