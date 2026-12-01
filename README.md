@@ -62,11 +62,9 @@ tests/                   Automated tests
 data/README.md           Local data and privacy guidance
 results/README.md        Generated output guidance
 ethics/                  Predictive-policing ethics presentation
-sustainability/          Sustainability research and stakeholder communication
 requirements.txt         Python dependencies
 ```
 
 ## Related academic work
 
 - [Ethics of Predictive Policing Using Historical Data](ethics/) — companion work examining historical data bias, algorithmic feedback loops, legal considerations, and accountability.
-- [Sustainability Research & Stakeholder Studies](sustainability/) — selected undergraduate work on population and resource sustainability and a stakeholder profile of a small-scale sustainable farm.
