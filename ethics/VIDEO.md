@@ -1,9 +1,10 @@
 # Recorded Presentation
 
-The original recorded presentation file is approximately 488 MB.
+**Ethics of Predictive Policing Using Historical Data**  
+Kathleen Kagan · DTSC 690 · Summer 1, 2026
 
-GitHub's standard repository file limit is 100 MB, so the MP4 should be hosted externally (for example, on YouTube as an unlisted video) and linked here rather than committed directly to the repository.
+[Watch the recorded presentation on YouTube](https://youtu.be/rUimZdtZDNs)
 
-**Video link:** _Add the hosted video URL here._
+The recording accompanies the final presentation and explores the ethical implications of predictive policing systems built from historical crime and police-interaction data.
 
-The recording accompanies the DTSC 690 final presentation, “Ethics of Predictive Policing Using Historical Data.”
+The video is hosted on YouTube as an **unlisted** video rather than stored in this repository. The original MP4 is approximately 488 MB, above GitHub's standard 100 MB file limit.
