@@ -63,3 +63,8 @@ data/README.md           Local data and privacy guidance
 results/README.md        Generated output guidance
 requirements.txt         Python dependencies
 ```
+
+
+## Related ethics research
+
+The [Ethics of Predictive Policing Using Historical Data](ethics/) presentation is a companion academic project examining historical data bias, algorithmic feedback loops, legal considerations, and accountability in predictive policing.
